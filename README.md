@@ -162,3 +162,13 @@ I also learned how SSH keys work, how AWS security groups control network access
 
 Successfully deployed.
 
+
+
+\## Deployment Screenshot
+
+
+
+!\[Live website deployed on AWS EC2](screenshots/deployment-screenshot.png)
+
+
+
